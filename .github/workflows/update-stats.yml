@@ -1,0 +1,38 @@
+name: Update Profile Stats Cards
+
+on:
+  schedule:
+    # Runs every 12 hours to keep profile SVG cards fresh without third-party 503s
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: write
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate stats and top-language SVG cards
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python .github/scripts/generate_cards.py
+
+      - name: Commit updated SVG cards if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-card.svg assets/langs-card.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh GitHub stats & language cards"
+            git push
+          fi
