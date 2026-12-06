@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="225" viewBox="0 0 430 225" role="img" aria-label="YashrajMiyatra GitHub Stats">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.2; }
+    .title { font: 700 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #58a6ff; }
+    .lbl { font: 500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .val { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f0f6fc; }
+    .grade { font: 800 24px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #58a6ff; }
+    .sub { font: 500 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8b949e; }
+  </style>
+  <rect x="1" y="1" width="428" height="223" rx="10" class="bg"/>
+  <text x="24" y="34" class="title">YashrajMiyatra&apos;s GitHub Stats</text>
+  <text x="24" y="74" class="lbl">Total Stars Earned:</text><text x="235" y="74" text-anchor="end" class="val">35</text><text x="24" y="98" class="lbl">Commits (This Year):</text><text x="235" y="98" text-anchor="end" class="val">1,093</text><text x="24" y="122" class="lbl">Total PRs:</text><text x="235" y="122" text-anchor="end" class="val">98</text><text x="24" y="146" class="lbl">Code Reviews:</text><text x="235" y="146" text-anchor="end" class="val">10</text><text x="24" y="170" class="lbl">Total Issues:</text><text x="235" y="170" text-anchor="end" class="val">80</text><text x="24" y="194" class="lbl">Followers:</text><text x="235" y="194" text-anchor="end" class="val">1</text>
+  <g transform="translate(340, 122)">
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#21262d" stroke-width="6"/>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#58a6ff" stroke-width="6"
+            stroke-linecap="round" stroke-dasharray="153.8 240" transform="rotate(-90)"/>
+    <text x="0" y="7" text-anchor="middle" class="grade">A-</text>
+    <text x="0" y="58" text-anchor="middle" class="sub">Top 35.6%</text>
+  </g>
+</svg>
