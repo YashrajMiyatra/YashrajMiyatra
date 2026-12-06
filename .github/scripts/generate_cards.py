@@ -145,24 +145,25 @@ def render_stats_svg(stats: dict, grade: str, pct: float) -> str:
 
 
 def render_langs_svg(langs: list[tuple[str, str, int]]) -> str:
-    total = sum(sz for _, _, sz in langs) or 1
-    top = langs[:6]
+    top = langs[:8]
+    shown_total = sum(sz for _, _, sz in top) or 1
+    all_total = sum(sz for _, _, sz in langs) or 1
 
     bar_parts = []
     legend_parts = []
     x_cursor = 24.0
-    bar_width = 382.0
+    bar_width = 382.0 - max(0, len(top) - 1) * 1.5
 
     for i, (name, color, size) in enumerate(top):
-        pct = (size / total) * 100.0
-        w = max(3.0, (bar_width - (x_cursor - 24.0)) if i + 1 == len(top) else (size / total) * bar_width)
+        pct = (size / all_total) * 100.0
+        w = max(4.0, (size / shown_total) * bar_width)
         bar_parts.append(
             f'<rect x="{x_cursor:.1f}" y="54" width="{w:.1f}" height="10" fill="{escape(color)}" rx="2"/>'
         )
         x_cursor += w + 1.5
 
         lx = 24 + (i % 2) * 195
-        ly = 95 + (i // 2) * 28
+        ly = 90 + (i // 2) * 25
         legend_parts.append(
             f'<circle cx="{lx + 5}" cy="{ly - 4}" r="5" fill="{escape(color)}"/>'
             f'<text x="{lx + 16}" y="{ly}" class="lbl">{escape(name)} '
