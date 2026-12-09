@@ -63,8 +63,6 @@ Active contributor and PR reviewer across Python core infrastructure, data valid
   <img src="https://raw.githubusercontent.com/YashrajMiyatra/YashrajMiyatra/main/assets/langs-card.svg" width="49%" alt="Most Used Languages" />
 </p>
 
-> *Cards auto-refresh every 12 hours via GitHub Actions — zero third-party rate-limit downtime.*
-
 ---
 
 ### 🛠️ Engineering Stack
