@@ -47,12 +47,12 @@ Building high-performance developer tools, databases, container runtimes, and au
 
 ### 🌐 Open Source Contributions & Code Reviews
 
-Active contributor and PR reviewer across Python core infrastructure, data validation, and ML ecosystems:
+Active contributor and PR reviewer across Python core infrastructure, HTTP, ORM, caching, and ML ecosystems:
 
-* ⚡ **[@encode](https://github.com/encode)** — PR reviewer on [`encode/httpx`](https://github.com/encode/httpx) ([#3856](https://github.com/encode/httpx/pull/3856), [#3845](https://github.com/encode/httpx/pull/3845), [#3837](https://github.com/encode/httpx/pull/3837))
-* 🛡️ **[@redis](https://github.com/redis)** — Contributor & PR reviewer on [`redis/redis-py`](https://github.com/redis/redis-py) ([#4675](https://github.com/redis/redis-py/pull/4675), [#4642](https://github.com/redis/redis-py/pull/4642))
-* 📦 **[@pydantic](https://github.com/pydantic)** — PR reviewer on [`pydantic/pydantic`](https://github.com/pydantic/pydantic) ([#14377](https://github.com/pydantic/pydantic/pull/14377), [#14375](https://github.com/pydantic/pydantic/pull/14375))
-* 🔥 **[@pytorch](https://github.com/pytorch)** — Contributor & PR reviewer on [`pytorch/ignite`](https://github.com/pytorch/ignite) ([#3936](https://github.com/pytorch/ignite/pull/3936))
+* ⚡ **[@encode](https://github.com/encode)** — PR reviewer on [`encode/httpx`](https://github.com/encode/httpx) ([#3956](https://github.com/encode/httpx/pull/3956), [#4008](https://github.com/encode/httpx/pull/4008), [#4009](https://github.com/encode/httpx/pull/4009), [#4010](https://github.com/encode/httpx/pull/4010))
+* 🔥 **[@pytorch](https://github.com/pytorch)** — Contributor & PR reviewer on [`pytorch/ignite`](https://github.com/pytorch/ignite) ([#3936](https://github.com/pytorch/ignite/pull/3936), [#3980](https://github.com/pytorch/ignite/pull/3980), [#4004](https://github.com/pytorch/ignite/pull/4004), [#4005](https://github.com/pytorch/ignite/pull/4005))
+* 🛡️ **[@redis](https://github.com/redis)** — Contributor & PR reviewer on [`redis/redis-py`](https://github.com/redis/redis-py) ([#4675](https://github.com/redis/redis-py/pull/4675), [#4868](https://github.com/redis/redis-py/pull/4868), [#4869](https://github.com/redis/redis-py/pull/4869))
+* 🚀 **[@fastapi](https://github.com/fastapi)** — PR reviewer on [`fastapi/sqlmodel`](https://github.com/fastapi/sqlmodel) ([#2175](https://github.com/fastapi/sqlmodel/pull/2175))
 
 ---
 
